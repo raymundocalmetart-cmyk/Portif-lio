@@ -4,6 +4,7 @@ body{margin:0;font-family:Georgia,"Times New Roman",serif;background:var(--bg);c
 header{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 16px;border-bottom:1px solid var(--line);background:var(--card);position:sticky;top:0;z-index:5}
 .brand{color:var(--ink);text-decoration:none;font-size:1.2rem;font-weight:bold;display:flex;flex-direction:column}
 .brand span{font-size:.65rem;font-weight:normal;color:var(--muted);letter-spacing:.04em}
+#langs{display:flex;flex-shrink:0}
 #langs button{border:1px solid var(--line);background:none;padding:6px 9px;margin-left:4px;border-radius:6px;cursor:pointer;font:inherit;font-size:.8rem;color:var(--muted)}
 #langs button.on{background:var(--accent);color:#fff;border-color:var(--accent)}
 main{max-width:1000px;margin:0 auto;padding:16px}

@@ -19,7 +19,10 @@ const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({"&": "&am
 const tr = o => (o && (o[lang] || o.es)) || "";
 const t = k => T[lang][k];
 const label = (group, key) => tr((DATA.siglas[group] || {})[key]) || key;
-const photo = id => id ? "https://drive.google.com/thumbnail?id=" + encodeURIComponent(id) + "&sz=w1000" : "";
+// Una foto puede ser un archivo del propio sitio (ej. fotos/AN-AG-ESM-001.jpg) o el ID de un archivo de Google Drive.
+const isLocal = v => /\.(jpe?g|png|webp|gif|svg)$/i.test(v) || v.includes("/");
+const photo = id => !id ? "" : (isLocal(id) ? id : "https://drive.google.com/thumbnail?id=" + encodeURIComponent(id) + "&sz=w1000");
+const mats = p => p.materiales || (p.material ? [p.material] : []);
 const priceText = p => (p.precio && p.precio.valor > 0) ? p.precio.valor + " " + (p.precio.moneda || "") : "";
 
 function render() {
@@ -32,7 +35,7 @@ function render() {
 
 function options(group) {
   return '<option value="">' + esc(t("all")) + "</option>" +
-    Object.keys(DATA.siglas[group]).map(k => '<option value="' + esc(k) + '">' + esc(label(group, k)) + "</option>").join("");
+    Object.keys(DATA.siglas[group]).filter(k => k !== "MX").map(k => '<option value="' + esc(k) + '">' + esc(label(group, k)) + "</option>").join("");
 }
 
 function renderList() {
@@ -54,7 +57,7 @@ function updateGrid() {
   const q = filters.q.trim().toLowerCase();
   const list = DATA.piezas.filter(p =>
     (!filters.tipo || p.tipo === filters.tipo) &&
-    (!filters.material || p.material === filters.material) &&
+    (!filters.material || mats(p).includes(filters.material)) &&
     (!q || p.codigo.toLowerCase().includes(q) || tr(p.nombre).toLowerCase().includes(q)));
   $("#grid").innerHTML = list.length ? list.map(p => {
     const img = photo((p.fotos || [])[0]);
@@ -85,7 +88,7 @@ function renderDetail(code) {
     '<table class="specs">' +
     "<tr><td>" + esc(t("code")) + "</td><td>" + esc(p.codigo) + "</td></tr>" +
     "<tr><td>" + esc(t("type")) + "</td><td>" + esc(label("tipos", p.tipo)) + "</td></tr>" +
-    "<tr><td>" + esc(t("material")) + "</td><td>" + esc(label("materiales", p.material)) + "</td></tr>" +
+    "<tr><td>" + esc(t("material")) + "</td><td>" + esc(mats(p).map(k => label("materiales", k)).join(", ")) + "</td></tr>" +
     "<tr><td>" + esc(t("stones")) + "</td><td>" + esc(stones) + "</td></tr></table>" +
     btn + "</div>";
   window.scrollTo(0, 0);

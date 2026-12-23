@@ -21,14 +21,16 @@
 3. El **ID** del archivo es la parte larga del enlace:
    `https://drive.google.com/file/d/ESTE_ES_EL_ID/view`
 4. Ese ID se pega en `data/pecas.json`, en `fotos` y `video`.
+5. Para probar, también se puede poner una foto dentro de la carpeta `fotos` del sitio y escribir su ruta, ej. `"fotos/AN-AG-ESM-001.jpg"`.
 
 ## 4. Códigos de pieza
 
 `TIPO-MATERIAL-PIEDRA-NÚMERO`, ejemplo `AN-AG-ESM-014` (anillo, plata, esmeralda, nº 14).
 
 - Tipos: AN anillo, PU pulsera, CO collar, AR aretes, DI dije
-- Materiales: AU oro, AG plata, CU cobre, BR bronce, AL alpaca
+- Materiales: AU oro, AG plata, CU cobre, BR bronce, AL alpaca, MX mixto (2 o más metales sin uno predominante)
 - Piedras: 30 siglas ya cargadas en `data/pecas.json` (sección `siglas` → `piedras`, ejemplo ESM esmeralda, AME amatista, TUR turquesa). Para agregar otra, copia una línea y cambia la sigla y los 3 nombres.
+- **Varias piedras o varios metales:** en el código va solo el **principal** (la piedra más importante; el metal predominante, o `MX` si es mitad y mitad). En la ficha se ponen **todos**: `"piedras": ["ESM","AME"]` y `"materiales": ["AG","CU"]`.
 - Pieza sin piedra: se deja `"piedras": []` y en el código se usa `SIN` (ejemplo `AN-AG-SIN-002`).
 
 ## 5. WhatsApp
@@ -37,4 +39,4 @@ En `data/pecas.json`, en `"whatsapp"` escribe tu número con código de país, s
 
 ## Nota
 
-La pieza `AN-AG-ESM-001` es solo un ejemplo. Se reemplaza por una pieza real.
+Las 10 piezas actuales (con dibujos en la carpeta `fotos`) son solo **ejemplos**. Se reemplazan por piezas reales.
