@@ -1,0 +1,40 @@
+# Catálogo de joyas — guía para Raymundo
+
+## 1. Subir el sitio a GitHub (sin instalar nada)
+
+1. Entra a tu repositorio en github.com (`Portif-lio`).
+2. Toca **Add file** → **Upload files**.
+3. Arrastra **todo el contenido** de la carpeta (index.html, style.css, app.js y la carpeta `data`). Si GitHub no acepta la carpeta, sube primero los 3 archivos y luego crea `data/pecas.json` con **Add file → Create new file**.
+4. Abajo toca **Commit changes**.
+
+## 2. Publicar el sitio (gratis)
+
+1. En el repositorio: **Settings** → **Pages**.
+2. En **Source** elige **Deploy from a branch**.
+3. Branch: **main**, carpeta **/ (root)** → **Save**.
+4. Espera 1–2 minutos. La dirección aparece arriba en esa misma pantalla.
+
+## 3. Fotos y videos en Google Drive
+
+1. Crea la carpeta `Catalogo-Joyas` y dentro una subcarpeta por pieza con su código (ej. `AN-AG-ESM-001`).
+2. Cada foto o video debe estar compartido como **"Cualquier persona con el enlace"** → **Lector**. Si no, no se verá en el sitio.
+3. El **ID** del archivo es la parte larga del enlace:
+   `https://drive.google.com/file/d/ESTE_ES_EL_ID/view`
+4. Ese ID se pega en `data/pecas.json`, en `fotos` y `video`.
+
+## 4. Códigos de pieza
+
+`TIPO-MATERIAL-PIEDRA-NÚMERO`, ejemplo `AN-AG-ESM-014` (anillo, plata, esmeralda, nº 14).
+
+- Tipos: AN anillo, PU pulsera, CO collar, AR aretes, DI dije
+- Materiales: AU oro, AG plata, CU cobre, BR bronce, AL alpaca
+- Piedras: 30 siglas ya cargadas en `data/pecas.json` (sección `siglas` → `piedras`, ejemplo ESM esmeralda, AME amatista, TUR turquesa). Para agregar otra, copia una línea y cambia la sigla y los 3 nombres.
+- Pieza sin piedra: se deja `"piedras": []` y en el código se usa `SIN` (ejemplo `AN-AG-SIN-002`).
+
+## 5. WhatsApp
+
+En `data/pecas.json`, en `"whatsapp"` escribe tu número con código de país, solo números (ejemplo: `51999999999`). Ya está cargado el número del negocio. Si queda vacío, el botón no aparece.
+
+## Nota
+
+La pieza `AN-AG-ESM-001` es solo un ejemplo. Se reemplaza por una pieza real.

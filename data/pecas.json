@@ -1,0 +1,238 @@
+{
+  "whatsapp": "5571996553123",
+  "siglas": {
+    "tipos": {
+      "AN": {
+        "es": "Anillo",
+        "pt": "Anel",
+        "en": "Ring"
+      },
+      "PU": {
+        "es": "Pulsera",
+        "pt": "Pulseira",
+        "en": "Bracelet"
+      },
+      "CO": {
+        "es": "Collar",
+        "pt": "Colar",
+        "en": "Necklace"
+      },
+      "AR": {
+        "es": "Aretes",
+        "pt": "Brincos",
+        "en": "Earrings"
+      },
+      "DI": {
+        "es": "Dije",
+        "pt": "Pingente",
+        "en": "Pendant"
+      }
+    },
+    "materiales": {
+      "AU": {
+        "es": "Oro",
+        "pt": "Ouro",
+        "en": "Gold"
+      },
+      "AG": {
+        "es": "Plata",
+        "pt": "Prata",
+        "en": "Silver"
+      },
+      "CU": {
+        "es": "Cobre",
+        "pt": "Cobre",
+        "en": "Copper"
+      },
+      "BR": {
+        "es": "Bronce",
+        "pt": "Bronze",
+        "en": "Bronze"
+      },
+      "AL": {
+        "es": "Alpaca",
+        "pt": "Alpaca",
+        "en": "Nickel silver"
+      }
+    },
+    "piedras": {
+      "ESM": {
+        "es": "Esmeralda",
+        "pt": "Esmeralda",
+        "en": "Emerald"
+      },
+      "DIA": {
+        "es": "Diamante",
+        "pt": "Diamante",
+        "en": "Diamond"
+      },
+      "RUB": {
+        "es": "Rubí",
+        "pt": "Rubi",
+        "en": "Ruby"
+      },
+      "ZAF": {
+        "es": "Zafiro",
+        "pt": "Safira",
+        "en": "Sapphire"
+      },
+      "AME": {
+        "es": "Amatista",
+        "pt": "Ametista",
+        "en": "Amethyst"
+      },
+      "CUA": {
+        "es": "Cuarzo",
+        "pt": "Quartzo",
+        "en": "Quartz"
+      },
+      "CRO": {
+        "es": "Cuarzo rosa",
+        "pt": "Quartzo rosa",
+        "en": "Rose quartz"
+      },
+      "CIT": {
+        "es": "Citrino",
+        "pt": "Citrino",
+        "en": "Citrine"
+      },
+      "CAH": {
+        "es": "Cuarzo ahumado",
+        "pt": "Quartzo fumê",
+        "en": "Smoky quartz"
+      },
+      "TOP": {
+        "es": "Topacio",
+        "pt": "Topázio",
+        "en": "Topaz"
+      },
+      "TUR": {
+        "es": "Turquesa",
+        "pt": "Turquesa",
+        "en": "Turquoise"
+      },
+      "OPA": {
+        "es": "Ópalo",
+        "pt": "Opala",
+        "en": "Opal"
+      },
+      "AGA": {
+        "es": "Ágata",
+        "pt": "Ágata",
+        "en": "Agate"
+      },
+      "ONI": {
+        "es": "Ónix",
+        "pt": "Ônix",
+        "en": "Onyx"
+      },
+      "JAS": {
+        "es": "Jaspe",
+        "pt": "Jaspe",
+        "en": "Jasper"
+      },
+      "LAP": {
+        "es": "Lapislázuli",
+        "pt": "Lápis-lazúli",
+        "en": "Lapis lazuli"
+      },
+      "MAL": {
+        "es": "Malaquita",
+        "pt": "Malaquita",
+        "en": "Malachite"
+      },
+      "GRA": {
+        "es": "Granate",
+        "pt": "Granada",
+        "en": "Garnet"
+      },
+      "PER": {
+        "es": "Perla",
+        "pt": "Pérola",
+        "en": "Pearl"
+      },
+      "PLU": {
+        "es": "Piedra luna",
+        "pt": "Pedra da lua",
+        "en": "Moonstone"
+      },
+      "OJT": {
+        "es": "Ojo de tigre",
+        "pt": "Olho de tigre",
+        "en": "Tiger's eye"
+      },
+      "AGU": {
+        "es": "Aguamarina",
+        "pt": "Água-marinha",
+        "en": "Aquamarine"
+      },
+      "TUM": {
+        "es": "Turmalina",
+        "pt": "Turmalina",
+        "en": "Tourmaline"
+      },
+      "PED": {
+        "es": "Peridoto",
+        "pt": "Peridoto",
+        "en": "Peridot"
+      },
+      "COR": {
+        "es": "Cornalina",
+        "pt": "Cornalina",
+        "en": "Carnelian"
+      },
+      "LAB": {
+        "es": "Labradorita",
+        "pt": "Labradorita",
+        "en": "Labradorite"
+      },
+      "AMZ": {
+        "es": "Amazonita",
+        "pt": "Amazonita",
+        "en": "Amazonite"
+      },
+      "SOD": {
+        "es": "Sodalita",
+        "pt": "Sodalita",
+        "en": "Sodalite"
+      },
+      "OBS": {
+        "es": "Obsidiana",
+        "pt": "Obsidiana",
+        "en": "Obsidian"
+      },
+      "ROD": {
+        "es": "Rodocrosita",
+        "pt": "Rodocrosita",
+        "en": "Rhodochrosite"
+      }
+    }
+  },
+  "piezas": [
+    {
+      "codigo": "AN-AG-ESM-001",
+      "tipo": "AN",
+      "material": "AG",
+      "piedras": [
+        "ESM"
+      ],
+      "nombre": {
+        "es": "Anillo de plata con esmeralda",
+        "pt": "Anel de prata com esmeralda",
+        "en": "Silver ring with emerald"
+      },
+      "descripcion": {
+        "es": "PIEZA DE EJEMPLO. Reemplazar con la descripción real.",
+        "pt": "PEÇA DE EXEMPLO. Substituir pela descrição real.",
+        "en": "EXAMPLE PIECE. Replace with the real description."
+      },
+      "precio": {
+        "valor": 0,
+        "moneda": "USD"
+      },
+      "fotos": [],
+      "video": "",
+      "disponible": true
+    }
+  ]
+}
