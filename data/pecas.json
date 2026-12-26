@@ -393,7 +393,14 @@
       "SER": {
         "es": "Serpentina",
         "pt": "Serpentina",
-        "en": "Serpentine"
+        "en": "Serpentine",
+        "variedades": {
+          "P": {
+            "es": "Serpentina con pirita",
+            "pt": "Serpentina com pirita",
+            "en": "Serpentine with pyrite"
+          }
+        }
       },
       "PIR": {
         "es": "Pirita",
@@ -573,6 +580,21 @@
         "pt": "Bruta",
         "en": "Rough"
       },
+      "T": {
+        "es": "Tallada",
+        "pt": "Entalhada",
+        "en": "Carved"
+      },
+      "S": {
+        "es": "Esfera",
+        "pt": "Esfera",
+        "en": "Bead"
+      },
+      "D": {
+        "es": "Gota",
+        "pt": "Gota",
+        "en": "Drop"
+      },
       "E": {
         "es": "Cabujón estrella",
         "pt": "Cabochão estrela",
@@ -583,299 +605,56 @@
         "pt": "Cabochão olho de gato",
         "en": "Cat's-eye cabochon"
       }
+    },
+    "incluye": {
+      "solo": {
+        "es": "Dije solo",
+        "pt": "Pingente sozinho",
+        "en": "Pendant only"
+      },
+      "cadena": {
+        "es": "Dije con cadena",
+        "pt": "Pingente com corrente",
+        "en": "Pendant with chain"
+      },
+      "gargantilla": {
+        "es": "Dije con gargantilla",
+        "pt": "Pingente com gargantilha",
+        "en": "Pendant with choker"
+      }
     }
   },
   "piezas": [
     {
-      "codigo": "AN-AG-ESM-001",
-      "tipo": "AN",
-      "materiales": [
-        "AG"
-      ],
-      "piedras": [
-        "ESMF",
-        "CUAFA"
-      ],
-      "nombre": {
-        "es": "Anillo de plata con esmeralda y amatista",
-        "pt": "Anel de prata com esmeralda e ametista",
-        "en": "Ring in silver with emerald and amethyst"
-      },
-      "descripcion": {
-        "es": "PIEZA DE EJEMPLO. Reemplazar con la descripción real.",
-        "pt": "PEÇA DE EXEMPLO. Substituir pela descrição real.",
-        "en": "EXAMPLE PIECE. Replace with the real description."
-      },
-      "precio": {
-        "valor": 180,
-        "moneda": "USD"
-      },
-      "fotos": [
-        "fotos/AN-AG-ESM-001.svg"
-      ],
-      "video": "",
-      "disponible": true
-    },
-    {
-      "codigo": "AN-AU-RUB-002",
-      "tipo": "AN",
-      "materiales": [
-        "AU"
-      ],
-      "piedras": [
-        "RUBF"
-      ],
-      "nombre": {
-        "es": "Anillo de oro con rubí",
-        "pt": "Anel de ouro com rubi",
-        "en": "Ring in gold with ruby"
-      },
-      "descripcion": {
-        "es": "PIEZA DE EJEMPLO. Reemplazar con la descripción real.",
-        "pt": "PEÇA DE EXEMPLO. Substituir pela descrição real.",
-        "en": "EXAMPLE PIECE. Replace with the real description."
-      },
-      "precio": {
-        "valor": 420,
-        "moneda": "USD"
-      },
-      "fotos": [
-        "fotos/AN-AU-RUB-002.svg"
-      ],
-      "video": "",
-      "disponible": true
-    },
-    {
-      "codigo": "CO-MX-TUR-003",
-      "tipo": "CO",
-      "materiales": [
-        "AG",
-        "CU"
-      ],
-      "piedras": [
-        "TURC"
-      ],
-      "nombre": {
-        "es": "Collar de plata y cobre con turquesa",
-        "pt": "Colar de prata e cobre com turquesa",
-        "en": "Necklace in silver and copper with turquoise"
-      },
-      "descripcion": {
-        "es": "PIEZA DE EJEMPLO. Reemplazar con la descripción real.",
-        "pt": "PEÇA DE EXEMPLO. Substituir pela descrição real.",
-        "en": "EXAMPLE PIECE. Replace with the real description."
-      },
-      "precio": {
-        "valor": 95,
-        "moneda": "USD"
-      },
-      "fotos": [
-        "fotos/CO-MX-TUR-003.svg"
-      ],
-      "video": "",
-      "disponible": true
-    },
-    {
-      "codigo": "PU-BR-SIN-004",
-      "tipo": "PU",
-      "materiales": [
-        "BR"
-      ],
-      "piedras": [],
-      "nombre": {
-        "es": "Pulsera de bronce",
-        "pt": "Pulseira de bronze",
-        "en": "Bracelet in bronze"
-      },
-      "descripcion": {
-        "es": "PIEZA DE EJEMPLO. Reemplazar con la descripción real.",
-        "pt": "PEÇA DE EXEMPLO. Substituir pela descrição real.",
-        "en": "EXAMPLE PIECE. Replace with the real description."
-      },
-      "precio": {
-        "valor": 45,
-        "moneda": "USD"
-      },
-      "fotos": [
-        "fotos/PU-BR-SIN-004.svg"
-      ],
-      "video": "",
-      "disponible": true
-    },
-    {
-      "codigo": "AR-AG-AGU-005",
-      "tipo": "AR",
-      "materiales": [
-        "AG"
-      ],
-      "piedras": [
-        "AGUF"
-      ],
-      "nombre": {
-        "es": "Aretes de plata con aguamarina",
-        "pt": "Brincos de prata com água-marinha",
-        "en": "Earrings in silver with aquamarine"
-      },
-      "descripcion": {
-        "es": "PIEZA DE EJEMPLO. Reemplazar con la descripción real.",
-        "pt": "PEÇA DE EXEMPLO. Substituir pela descrição real.",
-        "en": "EXAMPLE PIECE. Replace with the real description."
-      },
-      "precio": {
-        "valor": 70,
-        "moneda": "USD"
-      },
-      "fotos": [
-        "fotos/AR-AG-AGU-005.svg"
-      ],
-      "video": "",
-      "disponible": true
-    },
-    {
-      "codigo": "DI-MX-ZAF-006",
+      "codigo": "DI-BR-SER-001",
       "tipo": "DI",
       "materiales": [
-        "AU",
-        "AG"
-      ],
-      "piedras": [
-        "ZAFFA",
-        "CUAFI"
-      ],
-      "nombre": {
-        "es": "Dije de oro y plata con zafiro y citrino",
-        "pt": "Pingente de ouro e prata com safira e citrino",
-        "en": "Pendant in gold and silver with sapphire and citrine"
-      },
-      "descripcion": {
-        "es": "PIEZA DE EJEMPLO. Reemplazar con la descripción real.",
-        "pt": "PEÇA DE EXEMPLO. Substituir pela descrição real.",
-        "en": "EXAMPLE PIECE. Replace with the real description."
-      },
-      "precio": {
-        "valor": 260,
-        "moneda": "USD"
-      },
-      "fotos": [
-        "fotos/DI-MX-ZAF-006.svg"
-      ],
-      "video": "",
-      "disponible": true
-    },
-    {
-      "codigo": "AN-CU-OJT-007",
-      "tipo": "AN",
-      "materiales": [
-        "CU"
-      ],
-      "piedras": [
-        "OJTC"
-      ],
-      "nombre": {
-        "es": "Anillo de cobre con ojo de tigre",
-        "pt": "Anel de cobre com olho de tigre",
-        "en": "Ring in copper with tiger's eye"
-      },
-      "descripcion": {
-        "es": "PIEZA DE EJEMPLO. Reemplazar con la descripción real.",
-        "pt": "PEÇA DE EXEMPLO. Substituir pela descrição real.",
-        "en": "EXAMPLE PIECE. Replace with the real description."
-      },
-      "precio": {
-        "valor": 38,
-        "moneda": "USD"
-      },
-      "fotos": [
-        "fotos/AN-CU-OJT-007.svg"
-      ],
-      "video": "",
-      "disponible": false
-    },
-    {
-      "codigo": "CO-AL-LAP-008",
-      "tipo": "CO",
-      "materiales": [
-        "AL"
-      ],
-      "piedras": [
-        "LAPC",
-        "MALC"
-      ],
-      "nombre": {
-        "es": "Collar de alpaca con lapislázuli y malaquita",
-        "pt": "Colar de alpaca com lápis-lazúli e malaquita",
-        "en": "Necklace in nickel silver with lapis lazuli and malachite"
-      },
-      "descripcion": {
-        "es": "PIEZA DE EJEMPLO. Reemplazar con la descripción real.",
-        "pt": "PEÇA DE EXEMPLO. Substituir pela descrição real.",
-        "en": "EXAMPLE PIECE. Replace with the real description."
-      },
-      "precio": {
-        "valor": 85,
-        "moneda": "USD"
-      },
-      "fotos": [
-        "fotos/CO-AL-LAP-008.svg"
-      ],
-      "video": "",
-      "disponible": true
-    },
-    {
-      "codigo": "PU-MX-OPA-009",
-      "tipo": "PU",
-      "materiales": [
-        "AG",
-        "AU"
-      ],
-      "piedras": [
-        "OPACN",
-        "PER",
-        "CORC"
-      ],
-      "nombre": {
-        "es": "Pulsera de plata y oro con ópalo, perla y cornalina",
-        "pt": "Pulseira de prata e ouro com opala, pérola e cornalina",
-        "en": "Bracelet in silver and gold with opal, pearl and carnelian"
-      },
-      "descripcion": {
-        "es": "PIEZA DE EJEMPLO. Reemplazar con la descripción real.",
-        "pt": "PEÇA DE EXEMPLO. Substituir pela descrição real.",
-        "en": "EXAMPLE PIECE. Replace with the real description."
-      },
-      "precio": {
-        "valor": 310,
-        "moneda": "USD"
-      },
-      "fotos": [
-        "fotos/PU-MX-OPA-009.svg"
-      ],
-      "video": "",
-      "disponible": true
-    },
-    {
-      "codigo": "AR-BR-SIN-010",
-      "tipo": "AR",
-      "materiales": [
         "BR"
       ],
-      "piedras": [],
+      "piedras": [
+        "SERTP",
+        "TUMS",
+        "CUADA",
+        "GRAD",
+        "TUMDR"
+      ],
       "nombre": {
-        "es": "Aretes de bronce",
-        "pt": "Brincos de bronze",
-        "en": "Earrings in bronze"
+        "es": "Dije chacana de bronce con serpentina y pirita",
+        "pt": "Pingente chakana de bronze com serpentina e pirita",
+        "en": "Chakana pendant in bronze with serpentine and pyrite"
       },
       "descripcion": {
-        "es": "PIEZA DE EJEMPLO. Reemplazar con la descripción real.",
-        "pt": "PEÇA DE EXEMPLO. Substituir pela descrição real.",
-        "en": "EXAMPLE PIECE. Replace with the real description."
+        "es": "Dije artesanal de alambre de bronce tejido a mano (wire wrapping). Al centro, una serpentina con incrustaciones de pirita, tallada en forma de chacana (la cruz andina), rodeada de pequeñas esferas de turmalina. En la parte superior, un degradé de amatista, granate y turmalina rosada. Incluye cadena de argollas de bronce.",
+        "pt": "Pingente artesanal de arame de bronze trabalhado à mão (wire wrapping). No centro, uma serpentina com inclusões de pirita, entalhada em forma de chakana (a cruz andina), cercada por pequenas esferas de turmalina. Na parte superior, um degradê de ametista, granada e turmalina rosa. Acompanha corrente de argolas de bronze.",
+        "en": "Handmade wire-wrapped pendant in bronze wire. At the center, a serpentine with pyrite inclusions, carved in the shape of a chakana (the Andean cross), surrounded by small tourmaline beads. At the top, a gradient of amethyst, garnet and pink tourmaline. Comes with a bronze link chain."
       },
+      "incluye": "cadena",
       "precio": {
-        "valor": 32,
+        "valor": 0,
         "moneda": "USD"
       },
       "fotos": [
-        "fotos/AR-BR-SIN-010.svg"
+        "fotos/DI-BR-SER-001.jpg"
       ],
       "video": "",
       "disponible": true

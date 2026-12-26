@@ -1,0 +1,299 @@
+{
+  "nota": "Piezas de ejemplo usadas para probar el sitio. No se publican.",
+  "piezas": [
+    {
+      "codigo": "AN-AG-ESM-001",
+      "tipo": "AN",
+      "materiales": [
+        "AG"
+      ],
+      "piedras": [
+        "ESMF",
+        "CUAFA"
+      ],
+      "nombre": {
+        "es": "Anillo de plata con esmeralda y amatista",
+        "pt": "Anel de prata com esmeralda e ametista",
+        "en": "Ring in silver with emerald and amethyst"
+      },
+      "descripcion": {
+        "es": "PIEZA DE EJEMPLO. Reemplazar con la descripción real.",
+        "pt": "PEÇA DE EXEMPLO. Substituir pela descrição real.",
+        "en": "EXAMPLE PIECE. Replace with the real description."
+      },
+      "precio": {
+        "valor": 180,
+        "moneda": "USD"
+      },
+      "fotos": [
+        "fotos/AN-AG-ESM-001.svg"
+      ],
+      "video": "",
+      "disponible": true
+    },
+    {
+      "codigo": "AN-AU-RUB-002",
+      "tipo": "AN",
+      "materiales": [
+        "AU"
+      ],
+      "piedras": [
+        "RUBF"
+      ],
+      "nombre": {
+        "es": "Anillo de oro con rubí",
+        "pt": "Anel de ouro com rubi",
+        "en": "Ring in gold with ruby"
+      },
+      "descripcion": {
+        "es": "PIEZA DE EJEMPLO. Reemplazar con la descripción real.",
+        "pt": "PEÇA DE EXEMPLO. Substituir pela descrição real.",
+        "en": "EXAMPLE PIECE. Replace with the real description."
+      },
+      "precio": {
+        "valor": 420,
+        "moneda": "USD"
+      },
+      "fotos": [
+        "fotos/AN-AU-RUB-002.svg"
+      ],
+      "video": "",
+      "disponible": true
+    },
+    {
+      "codigo": "CO-MX-TUR-003",
+      "tipo": "CO",
+      "materiales": [
+        "AG",
+        "CU"
+      ],
+      "piedras": [
+        "TURC"
+      ],
+      "nombre": {
+        "es": "Collar de plata y cobre con turquesa",
+        "pt": "Colar de prata e cobre com turquesa",
+        "en": "Necklace in silver and copper with turquoise"
+      },
+      "descripcion": {
+        "es": "PIEZA DE EJEMPLO. Reemplazar con la descripción real.",
+        "pt": "PEÇA DE EXEMPLO. Substituir pela descrição real.",
+        "en": "EXAMPLE PIECE. Replace with the real description."
+      },
+      "precio": {
+        "valor": 95,
+        "moneda": "USD"
+      },
+      "fotos": [
+        "fotos/CO-MX-TUR-003.svg"
+      ],
+      "video": "",
+      "disponible": true
+    },
+    {
+      "codigo": "PU-BR-SIN-004",
+      "tipo": "PU",
+      "materiales": [
+        "BR"
+      ],
+      "piedras": [],
+      "nombre": {
+        "es": "Pulsera de bronce",
+        "pt": "Pulseira de bronze",
+        "en": "Bracelet in bronze"
+      },
+      "descripcion": {
+        "es": "PIEZA DE EJEMPLO. Reemplazar con la descripción real.",
+        "pt": "PEÇA DE EXEMPLO. Substituir pela descrição real.",
+        "en": "EXAMPLE PIECE. Replace with the real description."
+      },
+      "precio": {
+        "valor": 45,
+        "moneda": "USD"
+      },
+      "fotos": [
+        "fotos/PU-BR-SIN-004.svg"
+      ],
+      "video": "",
+      "disponible": true
+    },
+    {
+      "codigo": "AR-AG-AGU-005",
+      "tipo": "AR",
+      "materiales": [
+        "AG"
+      ],
+      "piedras": [
+        "AGUF"
+      ],
+      "nombre": {
+        "es": "Aretes de plata con aguamarina",
+        "pt": "Brincos de prata com água-marinha",
+        "en": "Earrings in silver with aquamarine"
+      },
+      "descripcion": {
+        "es": "PIEZA DE EJEMPLO. Reemplazar con la descripción real.",
+        "pt": "PEÇA DE EXEMPLO. Substituir pela descrição real.",
+        "en": "EXAMPLE PIECE. Replace with the real description."
+      },
+      "precio": {
+        "valor": 70,
+        "moneda": "USD"
+      },
+      "fotos": [
+        "fotos/AR-AG-AGU-005.svg"
+      ],
+      "video": "",
+      "disponible": true
+    },
+    {
+      "codigo": "DI-MX-ZAF-006",
+      "tipo": "DI",
+      "materiales": [
+        "AU",
+        "AG"
+      ],
+      "piedras": [
+        "ZAFFA",
+        "CUAFI"
+      ],
+      "nombre": {
+        "es": "Dije de oro y plata con zafiro y citrino",
+        "pt": "Pingente de ouro e prata com safira e citrino",
+        "en": "Pendant in gold and silver with sapphire and citrine"
+      },
+      "descripcion": {
+        "es": "PIEZA DE EJEMPLO. Reemplazar con la descripción real.",
+        "pt": "PEÇA DE EXEMPLO. Substituir pela descrição real.",
+        "en": "EXAMPLE PIECE. Replace with the real description."
+      },
+      "precio": {
+        "valor": 260,
+        "moneda": "USD"
+      },
+      "fotos": [
+        "fotos/DI-MX-ZAF-006.svg"
+      ],
+      "video": "",
+      "disponible": true
+    },
+    {
+      "codigo": "AN-CU-OJT-007",
+      "tipo": "AN",
+      "materiales": [
+        "CU"
+      ],
+      "piedras": [
+        "OJTC"
+      ],
+      "nombre": {
+        "es": "Anillo de cobre con ojo de tigre",
+        "pt": "Anel de cobre com olho de tigre",
+        "en": "Ring in copper with tiger's eye"
+      },
+      "descripcion": {
+        "es": "PIEZA DE EJEMPLO. Reemplazar con la descripción real.",
+        "pt": "PEÇA DE EXEMPLO. Substituir pela descrição real.",
+        "en": "EXAMPLE PIECE. Replace with the real description."
+      },
+      "precio": {
+        "valor": 38,
+        "moneda": "USD"
+      },
+      "fotos": [
+        "fotos/AN-CU-OJT-007.svg"
+      ],
+      "video": "",
+      "disponible": false
+    },
+    {
+      "codigo": "CO-AL-LAP-008",
+      "tipo": "CO",
+      "materiales": [
+        "AL"
+      ],
+      "piedras": [
+        "LAPC",
+        "MALC"
+      ],
+      "nombre": {
+        "es": "Collar de alpaca con lapislázuli y malaquita",
+        "pt": "Colar de alpaca com lápis-lazúli e malaquita",
+        "en": "Necklace in nickel silver with lapis lazuli and malachite"
+      },
+      "descripcion": {
+        "es": "PIEZA DE EJEMPLO. Reemplazar con la descripción real.",
+        "pt": "PEÇA DE EXEMPLO. Substituir pela descrição real.",
+        "en": "EXAMPLE PIECE. Replace with the real description."
+      },
+      "precio": {
+        "valor": 85,
+        "moneda": "USD"
+      },
+      "fotos": [
+        "fotos/CO-AL-LAP-008.svg"
+      ],
+      "video": "",
+      "disponible": true
+    },
+    {
+      "codigo": "PU-MX-OPA-009",
+      "tipo": "PU",
+      "materiales": [
+        "AG",
+        "AU"
+      ],
+      "piedras": [
+        "OPACN",
+        "PER",
+        "CORC"
+      ],
+      "nombre": {
+        "es": "Pulsera de plata y oro con ópalo, perla y cornalina",
+        "pt": "Pulseira de prata e ouro com opala, pérola e cornalina",
+        "en": "Bracelet in silver and gold with opal, pearl and carnelian"
+      },
+      "descripcion": {
+        "es": "PIEZA DE EJEMPLO. Reemplazar con la descripción real.",
+        "pt": "PEÇA DE EXEMPLO. Substituir pela descrição real.",
+        "en": "EXAMPLE PIECE. Replace with the real description."
+      },
+      "precio": {
+        "valor": 310,
+        "moneda": "USD"
+      },
+      "fotos": [
+        "fotos/PU-MX-OPA-009.svg"
+      ],
+      "video": "",
+      "disponible": true
+    },
+    {
+      "codigo": "AR-BR-SIN-010",
+      "tipo": "AR",
+      "materiales": [
+        "BR"
+      ],
+      "piedras": [],
+      "nombre": {
+        "es": "Aretes de bronce",
+        "pt": "Brincos de bronze",
+        "en": "Earrings in bronze"
+      },
+      "descripcion": {
+        "es": "PIEZA DE EJEMPLO. Reemplazar con la descripción real.",
+        "pt": "PEÇA DE EXEMPLO. Substituir pela descrição real.",
+        "en": "EXAMPLE PIECE. Replace with the real description."
+      },
+      "precio": {
+        "valor": 32,
+        "moneda": "USD"
+      },
+      "fotos": [
+        "fotos/AR-BR-SIN-010.svg"
+      ],
+      "video": "",
+      "disponible": true
+    }
+  ]
+}

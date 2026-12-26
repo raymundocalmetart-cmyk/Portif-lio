@@ -1,8 +1,8 @@
 // Catálogo de joyas: lee data/pecas.json y dibuja la lista y la ficha de cada pieza.
 const T = {
-  es: {search: "Buscar por código o nombre", all: "Todos", type: "Tipo", material: "Material", stones: "Piedras", code: "Código", back: "← Volver", ask: "Consultar por WhatsApp", hello: "Hola, me interesa la pieza", empty: "No hay piezas con esos filtros.", sold: "Vendida", video: "Video", price: "Precio", none: "Sin piedras", stone: "Piedra"},
-  pt: {search: "Buscar por código ou nome", all: "Todos", type: "Tipo", material: "Material", stones: "Pedras", code: "Código", back: "← Voltar", ask: "Consultar pelo WhatsApp", hello: "Olá, tenho interesse na peça", empty: "Nenhuma peça com esses filtros.", sold: "Vendida", video: "Vídeo", price: "Preço", none: "Sem pedras", stone: "Pedra"},
-  en: {search: "Search by code or name", all: "All", type: "Type", material: "Material", stones: "Stones", code: "Code", back: "← Back", ask: "Ask on WhatsApp", hello: "Hi, I'm interested in piece", empty: "No pieces match these filters.", sold: "Sold", video: "Video", price: "Price", none: "No stones", stone: "Stone"}
+  es: {search: "Buscar por código o nombre", all: "Todos", type: "Tipo", material: "Material", stones: "Piedras", code: "Código", back: "← Volver", ask: "Consultar por WhatsApp", hello: "Hola, me interesa la pieza", empty: "No hay piezas con esos filtros.", sold: "Vendida", video: "Video", price: "Precio", none: "Sin piedras", stone: "Piedra", includes: "Incluye"},
+  pt: {search: "Buscar por código ou nome", all: "Todos", type: "Tipo", material: "Material", stones: "Pedras", code: "Código", back: "← Voltar", ask: "Consultar pelo WhatsApp", hello: "Olá, tenho interesse na peça", empty: "Nenhuma peça com esses filtros.", sold: "Vendida", video: "Vídeo", price: "Preço", none: "Sem pedras", stone: "Pedra", includes: "Inclui"},
+  en: {search: "Search by code or name", all: "All", type: "Type", material: "Material", stones: "Stones", code: "Code", back: "← Back", ask: "Ask on WhatsApp", hello: "Hi, I'm interested in piece", empty: "No pieces match these filters.", sold: "Sold", video: "Video", price: "Price", none: "No stones", stone: "Stone", includes: "Includes"}
 };
 
 let DATA = null;
@@ -108,7 +108,8 @@ function renderDetail(code) {
     "<tr><td>" + esc(t("code")) + "</td><td>" + esc(p.codigo) + "</td></tr>" +
     "<tr><td>" + esc(t("type")) + "</td><td>" + esc(label("tipos", p.tipo)) + "</td></tr>" +
     "<tr><td>" + esc(t("material")) + "</td><td>" + esc(mats(p).map(k => label("materiales", k)).join(", ")) + "</td></tr>" +
-    "<tr><td>" + esc(t("stones")) + "</td><td>" + esc(stones) + "</td></tr></table>" +
+    "<tr><td>" + esc(t("stones")) + "</td><td>" + esc(stones) + "</td></tr>" +
+    (p.incluye && DATA.siglas.incluye && DATA.siglas.incluye[p.incluye] ? "<tr><td>" + esc(t("includes")) + "</td><td>" + esc(label("incluye", p.incluye)) + "</td></tr>" : "") + "</table>" +
     btn + "</div>";
   window.scrollTo(0, 0);
 }

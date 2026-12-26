@@ -31,7 +31,7 @@
 - Materiales: AU oro, AG plata, CU cobre, BR bronce, AL alpaca, MX mixto (2 o más metales sin uno predominante)
 - Piedras: en el código de la pieza va solo la **especie** (3 letras, ej. `TOP`). En la ficha, cada piedra lleva su código completo: **ESPECIE + TALLA + VARIEDAD**.
   - Ejemplos: `TOPCL` = topacio, cabujón, london blue · `CUAFA` = cuarzo, facetada, amatista · `ESMF` = esmeralda facetada.
-  - Tallas: F facetada, C cabujón, B bruta, E cabujón estrella, G cabujón ojo de gato.
+  - Tallas: F facetada, C cabujón, B bruta, T tallada, S esfera, D gota, E cabujón estrella, G cabujón ojo de gato.
   - La lista completa de especies y variedades está en **raymundocalmet.art/codigos.html** (con buscador).
   - En `pecas.json`: `"piedras": ["TOPCL", "TUMFN"]`. El sitio escribe solo el nombre en español, portugués e inglés.
 - **Varias piedras o varios metales:** en el código va solo el **principal** (la piedra más importante; el metal predominante, o `MX` si es mitad y mitad). En la ficha se ponen **todos**: `"piedras": ["ESMF","CUAFA"]` y `"materiales": ["AG","CU"]`.
