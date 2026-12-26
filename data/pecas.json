@@ -226,6 +226,16 @@
             "es": "Granate verde",
             "pt": "Granada verde",
             "en": "Green garnet"
+          },
+          "T": {
+            "es": "Tsavorita",
+            "pt": "Tsavorita",
+            "en": "Tsavorite"
+          },
+          "M": {
+            "es": "Demantoide",
+            "pt": "Demantoide",
+            "en": "Demantoid"
           }
         }
       },
@@ -263,6 +273,31 @@
             "es": "Zafiro negro",
             "pt": "Safira preta",
             "en": "Black sapphire"
+          },
+          "R": {
+            "es": "Zafiro rosado",
+            "pt": "Safira rosa",
+            "en": "Pink sapphire"
+          },
+          "O": {
+            "es": "Zafiro naranja",
+            "pt": "Safira laranja",
+            "en": "Orange sapphire"
+          },
+          "P": {
+            "es": "Zafiro violeta",
+            "pt": "Safira violeta",
+            "en": "Purple sapphire"
+          },
+          "W": {
+            "es": "Zafiro blanco",
+            "pt": "Safira branca",
+            "en": "White sapphire"
+          },
+          "D": {
+            "es": "Zafiro padparadscha",
+            "pt": "Safira padparadscha",
+            "en": "Padparadscha sapphire"
           }
         }
       },
@@ -516,10 +551,10 @@
         "pt": "Pérola",
         "en": "Pearl"
       },
-      "CHU": {
-        "es": "Chunguita",
-        "pt": "Chunguita",
-        "en": "Chunguita"
+      "SHU": {
+        "es": "Shungita",
+        "pt": "Shungita",
+        "en": "Shungite"
       }
     },
     "tallas": {
