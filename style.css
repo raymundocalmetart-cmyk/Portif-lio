@@ -10,10 +10,10 @@ header{display:flex;justify-content:space-between;align-items:center;gap:12px;pa
 main{max-width:1000px;margin:0 auto;padding:16px}
 .msg{color:var(--muted);text-align:center;padding:40px 0}
 .filters{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:16px}
-.filters input{grid-column:1/-1}
+.filters input,.filters #fpie{grid-column:1/-1}
 .filters input,.filters select{padding:10px;border:1px solid var(--line);border-radius:8px;font:inherit;background:var(--card)}
 .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
-@media(min-width:700px){.grid{grid-template-columns:repeat(3,1fr)}.filters{grid-template-columns:2fr 1fr 1fr}.filters input{grid-column:auto}}
+@media(min-width:700px){.grid{grid-template-columns:repeat(3,1fr)}.filters{grid-template-columns:2fr 1fr 1fr 1fr}.filters input,.filters #fpie{grid-column:auto}}
 .card{background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden;text-decoration:none;color:inherit;display:block}
 .card .ph{aspect-ratio:1;background:#efe8dc center/cover no-repeat;display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:.75rem}
 .card .info{padding:10px}
@@ -32,3 +32,10 @@ main{max-width:1000px;margin:0 auto;padding:16px}
 .big-price{font-size:1.4rem;color:var(--accent);font-weight:bold;margin:8px 0}
 .btn{display:block;text-align:center;background:#1f8f4a;color:#fff;padding:14px;border-radius:10px;text-decoration:none;font-weight:bold;margin:16px 0}
 .sold{display:inline-block;background:#b33;color:#fff;font-size:.7rem;padding:2px 8px;border-radius:4px;margin-left:6px}
+
+.ref table{width:100%;border-collapse:collapse;margin:8px 0 24px;font-size:.9rem}
+.ref th,.ref td{padding:6px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.ref th{color:var(--muted);font-weight:normal;font-size:.75rem}
+.ref td.k{font-family:ui-monospace,Menlo,monospace;white-space:nowrap;color:var(--accent)}
+.ref td.v{padding-left:24px;color:var(--muted)}
+.ref input{width:100%;padding:10px;border:1px solid var(--line);border-radius:8px;font:inherit;margin:8px 0 16px}

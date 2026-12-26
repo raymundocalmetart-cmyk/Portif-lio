@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Códigos de piedras · Raymundo Calmet</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header><a class="brand" href="./">Raymundo Calmet<span>guía interna de códigos</span></a></header>
+  <main class="ref" id="ref"><p class="msg">…</p></main>
+  <script>
+  const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+  fetch("data/pecas.json").then(r => r.json()).then(d => {
+    const S = d.siglas, rows = [];
+    Object.keys(S.piedras).forEach(k => {
+      const s = S.piedras[k];
+      rows.push('<tr data-t="' + esc((k + " " + s.es + " " + s.pt + " " + s.en).toLowerCase()) + '"><td class="k">' + k + "</td><td>" + esc(s.es) + "</td><td>" + esc(s.pt) + "</td><td>" + esc(s.en) + "</td></tr>");
+      Object.keys(s.variedades || {}).forEach(v => {
+        const x = s.variedades[v];
+        rows.push('<tr data-t="' + esc((k + v + " " + x.es + " " + x.pt + " " + x.en).toLowerCase()) + '"><td class="k v">' + k + "·<b>" + v + "</b></td><td class=\"v\">" + esc(x.es) + "</td><td class=\"v\">" + esc(x.pt) + "</td><td class=\"v\">" + esc(x.en) + "</td></tr>");
+      });
+    });
+    const cuts = Object.keys(S.tallas).map(k => '<tr><td class="k">' + k + "</td><td>" + esc(S.tallas[k].es) + "</td><td>" + esc(S.tallas[k].pt) + "</td><td>" + esc(S.tallas[k].en) + "</td></tr>").join("");
+    document.getElementById("ref").innerHTML =
+      "<h2>Cómo se arma el código de una piedra</h2>" +
+      "<p><b>ESPECIE</b> (3 letras) + <b>TALLA</b> (1 letra) + <b>VARIEDAD</b> (1 letra). Ejemplos: <b>TOPCL</b> = topacio, cabujón, london blue · <b>CUAFA</b> = cuarzo, facetada, amatista · <b>ESMF</b> = esmeralda facetada. La talla y la variedad son opcionales.</p>" +
+      "<h3>Tallas</h3><table><tr><th>Letra</th><th>Español</th><th>Português</th><th>English</th></tr>" + cuts + "</table>" +
+      "<h3>Piedras y variedades</h3><input id=\"f\" type=\"search\" placeholder=\"Buscar piedra, variedad o sigla\">" +
+      "<table id=\"t\"><tr><th>Código</th><th>Español</th><th>Português</th><th>English</th></tr>" + rows.join("") + "</table>";
+    document.getElementById("f").oninput = e => {
+      const q = e.target.value.trim().toLowerCase();
+      document.querySelectorAll("#t tr[data-t]").forEach(r => r.style.display = !q || r.dataset.t.includes(q) ? "" : "none");
+    };
+  }).catch(() => { document.getElementById("ref").innerHTML = '<p class="msg">No se pudo cargar.</p>'; });
+  </script>
+</body>
+</html>

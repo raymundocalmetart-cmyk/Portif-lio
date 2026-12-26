@@ -1,8 +1,8 @@
 // Catálogo de joyas: lee data/pecas.json y dibuja la lista y la ficha de cada pieza.
 const T = {
-  es: {search: "Buscar por código o nombre", all: "Todos", type: "Tipo", material: "Material", stones: "Piedras", code: "Código", back: "← Volver", ask: "Consultar por WhatsApp", hello: "Hola, me interesa la pieza", empty: "No hay piezas con esos filtros.", sold: "Vendida", video: "Video", price: "Precio", none: "Sin piedras"},
-  pt: {search: "Buscar por código ou nome", all: "Todos", type: "Tipo", material: "Material", stones: "Pedras", code: "Código", back: "← Voltar", ask: "Consultar pelo WhatsApp", hello: "Olá, tenho interesse na peça", empty: "Nenhuma peça com esses filtros.", sold: "Vendida", video: "Vídeo", price: "Preço", none: "Sem pedras"},
-  en: {search: "Search by code or name", all: "All", type: "Type", material: "Material", stones: "Stones", code: "Code", back: "← Back", ask: "Ask on WhatsApp", hello: "Hi, I'm interested in piece", empty: "No pieces match these filters.", sold: "Sold", video: "Video", price: "Price", none: "No stones"}
+  es: {search: "Buscar por código o nombre", all: "Todos", type: "Tipo", material: "Material", stones: "Piedras", code: "Código", back: "← Volver", ask: "Consultar por WhatsApp", hello: "Hola, me interesa la pieza", empty: "No hay piezas con esos filtros.", sold: "Vendida", video: "Video", price: "Precio", none: "Sin piedras", stone: "Piedra"},
+  pt: {search: "Buscar por código ou nome", all: "Todos", type: "Tipo", material: "Material", stones: "Pedras", code: "Código", back: "← Voltar", ask: "Consultar pelo WhatsApp", hello: "Olá, tenho interesse na peça", empty: "Nenhuma peça com esses filtros.", sold: "Vendida", video: "Vídeo", price: "Preço", none: "Sem pedras", stone: "Pedra"},
+  en: {search: "Search by code or name", all: "All", type: "Type", material: "Material", stones: "Stones", code: "Code", back: "← Back", ask: "Ask on WhatsApp", hello: "Hi, I'm interested in piece", empty: "No pieces match these filters.", sold: "Sold", video: "Video", price: "Price", none: "No stones", stone: "Stone"}
 };
 
 let DATA = null;
@@ -13,7 +13,7 @@ try {
   lang = saved || (["es", "pt", "en"].includes(nav) ? nav : "es");
 } catch (e) {}
 
-const filters = {q: "", tipo: "", material: ""};
+const filters = {q: "", tipo: "", material: "", piedra: ""};
 const $ = s => document.querySelector(s);
 const esc = s => String(s == null ? "" : s).replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
 const tr = o => (o && (o[lang] || o.es)) || "";
@@ -23,6 +23,21 @@ const label = (group, key) => tr((DATA.siglas[group] || {})[key]) || key;
 const isLocal = v => /\.(jpe?g|png|webp|gif|svg)$/i.test(v) || v.includes("/");
 const photo = id => !id ? "" : (isLocal(id) ? id : "https://drive.google.com/thumbnail?id=" + encodeURIComponent(id) + "&sz=w1000");
 const mats = p => p.materiales || (p.material ? [p.material] : []);
+// Código de piedra: ESPECIE (3 letras) + TALLA (1 letra, opcional) + VARIEDAD (1 letra, opcional). Ej.: TOPCL = topacio, cabujón, london blue.
+const stoneSpecies = c => String(c).slice(0, 3);
+function stoneName(c) {
+  const sp = DATA.siglas.piedras[stoneSpecies(c)];
+  if (!sp) return c;
+  const v = String(c).charAt(4), cut = String(c).charAt(3);
+  const vr = v && sp.variedades && sp.variedades[v];
+  const tl = cut && DATA.siglas.tallas && DATA.siglas.tallas[cut];
+  return tr(vr || sp) + (tl ? " (" + tr(tl).toLowerCase() + ")" : "");
+}
+function stoneOptions() {
+  const used = [...new Set(DATA.piezas.flatMap(p => (p.piedras || []).map(stoneSpecies)))]
+    .filter(k => DATA.siglas.piedras[k]).sort((a, b) => tr(DATA.siglas.piedras[a]).localeCompare(tr(DATA.siglas.piedras[b]), lang));
+  return '<option value="">' + esc(t("all")) + "</option>" + used.map(k => '<option value="' + esc(k) + '">' + esc(tr(DATA.siglas.piedras[k])) + "</option>").join("");
+}
 const priceText = p => (p.precio && p.precio.valor > 0) ? p.precio.valor + " " + (p.precio.moneda || "") : "";
 
 function render() {
@@ -44,12 +59,15 @@ function renderList() {
     '<input id="q" type="search" placeholder="' + esc(t("search")) + '" value="' + esc(filters.q) + '">' +
     '<select id="ftipo" aria-label="' + esc(t("type")) + '">' + options("tipos") + "</select>" +
     '<select id="fmat" aria-label="' + esc(t("material")) + '">' + options("materiales") + "</select>" +
+    '<select id="fpie" aria-label="' + esc(t("stone")) + '">' + stoneOptions() + "</select>" +
     "</div><div id=\"grid\" class=\"grid\"></div>";
   $("#ftipo").value = filters.tipo;
   $("#fmat").value = filters.material;
+  $("#fpie").value = filters.piedra;
   $("#q").oninput = e => { filters.q = e.target.value; updateGrid(); };
   $("#ftipo").onchange = e => { filters.tipo = e.target.value; updateGrid(); };
   $("#fmat").onchange = e => { filters.material = e.target.value; updateGrid(); };
+  $("#fpie").onchange = e => { filters.piedra = e.target.value; updateGrid(); };
   updateGrid();
 }
 
@@ -58,7 +76,8 @@ function updateGrid() {
   const list = DATA.piezas.filter(p =>
     (!filters.tipo || p.tipo === filters.tipo) &&
     (!filters.material || mats(p).includes(filters.material)) &&
-    (!q || p.codigo.toLowerCase().includes(q) || tr(p.nombre).toLowerCase().includes(q)));
+    (!filters.piedra || (p.piedras || []).some(c => stoneSpecies(c) === filters.piedra)) &&
+    (!q || (p.codigo + " " + tr(p.nombre) + " " + (p.piedras || []).map(stoneName).join(" ")).toLowerCase().includes(q)));
   $("#grid").innerHTML = list.length ? list.map(p => {
     const img = photo((p.fotos || [])[0]);
     return '<a class="card" href="#/pieza/' + encodeURIComponent(p.codigo) + '">' +
@@ -72,7 +91,7 @@ function updateGrid() {
 function renderDetail(code) {
   const p = DATA.piezas.find(x => x.codigo === code);
   if (!p) { location.hash = "#/"; return; }
-  const stones = (p.piedras || []).map(k => label("piedras", k)).join(", ") || t("none");
+  const stones = (p.piedras || []).map(stoneName).join("; ") || t("none");
   const fotos = (p.fotos || []).map(id => '<img loading="lazy" src="' + esc(photo(id)) + '" alt="' + esc(tr(p.nombre)) + '">').join("");
   const video = p.video ? '<div class="video"><iframe src="https://drive.google.com/file/d/' + encodeURIComponent(p.video) + '/preview" allow="autoplay" allowfullscreen title="' + esc(t("video")) + '"></iframe></div>' : "";
   const wa = String(DATA.whatsapp || "").replace(/\D/g, "");

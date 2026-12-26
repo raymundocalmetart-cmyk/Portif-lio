@@ -61,80 +61,324 @@
       }
     },
     "piedras": {
+      "CUA": {
+        "es": "Cuarzo",
+        "pt": "Quartzo",
+        "en": "Quartz",
+        "variedades": {
+          "C": {
+            "es": "Cuarzo cristal",
+            "pt": "Quartzo cristal",
+            "en": "Clear quartz"
+          },
+          "R": {
+            "es": "Cuarzo rosado",
+            "pt": "Quartzo rosa",
+            "en": "Rose quartz"
+          },
+          "H": {
+            "es": "Cuarzo humo",
+            "pt": "Quartzo fumê",
+            "en": "Smoky quartz"
+          },
+          "I": {
+            "es": "Citrino",
+            "pt": "Citrino",
+            "en": "Citrine"
+          },
+          "A": {
+            "es": "Amatista",
+            "pt": "Ametista",
+            "en": "Amethyst"
+          },
+          "G": {
+            "es": "Cuarzo green golden",
+            "pt": "Quartzo green gold",
+            "en": "Green gold quartz"
+          },
+          "U": {
+            "es": "Cuarzo con rutilos",
+            "pt": "Quartzo com rutilos",
+            "en": "Rutilated quartz"
+          },
+          "L": {
+            "es": "Cuarzo jardín (lodolita)",
+            "pt": "Quartzo jardim (lodolita)",
+            "en": "Garden quartz (lodolite)"
+          },
+          "D": {
+            "es": "Cuarzo dendrítico",
+            "pt": "Quartzo dendrítico",
+            "en": "Dendritic quartz"
+          },
+          "N": {
+            "es": "Cuarzo con turmalina negra (aturmalinado / grafito)",
+            "pt": "Quartzo com turmalina negra (turmalinado)",
+            "en": "Quartz with black tourmaline"
+          },
+          "V": {
+            "es": "Cuarzo con turmalina verde",
+            "pt": "Quartzo com turmalina verde",
+            "en": "Quartz with green tourmaline"
+          },
+          "B": {
+            "es": "Bolivianita (ametrino)",
+            "pt": "Bolivianita (ametrino)",
+            "en": "Bolivianite (ametrine)"
+          }
+        }
+      },
+      "TOP": {
+        "es": "Topacio",
+        "pt": "Topázio",
+        "en": "Topaz",
+        "variedades": {
+          "I": {
+            "es": "Topacio imperial",
+            "pt": "Topázio imperial",
+            "en": "Imperial topaz"
+          },
+          "S": {
+            "es": "Topacio sky blue",
+            "pt": "Topázio sky blue",
+            "en": "Sky blue topaz"
+          },
+          "L": {
+            "es": "Topacio london blue",
+            "pt": "Topázio london blue",
+            "en": "London blue topaz"
+          },
+          "W": {
+            "es": "Topacio swiss blue",
+            "pt": "Topázio swiss blue",
+            "en": "Swiss blue topaz"
+          }
+        }
+      },
+      "TUM": {
+        "es": "Turmalina",
+        "pt": "Turmalina",
+        "en": "Tourmaline",
+        "variedades": {
+          "N": {
+            "es": "Turmalina negra",
+            "pt": "Turmalina preta",
+            "en": "Black tourmaline"
+          },
+          "V": {
+            "es": "Turmalina verde",
+            "pt": "Turmalina verde",
+            "en": "Green tourmaline"
+          },
+          "R": {
+            "es": "Turmalina rosada (rubelita)",
+            "pt": "Turmalina rosa (rubelita)",
+            "en": "Pink tourmaline (rubellite)"
+          },
+          "I": {
+            "es": "Turmalina azul (indicolita)",
+            "pt": "Turmalina azul (indicolita)",
+            "en": "Blue tourmaline (indicolite)"
+          },
+          "S": {
+            "es": "Turmalina sandía",
+            "pt": "Turmalina melancia",
+            "en": "Watermelon tourmaline"
+          },
+          "B": {
+            "es": "Turmalina bicolor",
+            "pt": "Turmalina bicolor",
+            "en": "Bicolor tourmaline"
+          },
+          "G": {
+            "es": "Turmalina gris",
+            "pt": "Turmalina cinza",
+            "en": "Gray tourmaline"
+          }
+        }
+      },
+      "AGU": {
+        "es": "Aguamarina",
+        "pt": "Água-marinha",
+        "en": "Aquamarine"
+      },
+      "HEL": {
+        "es": "Heliodoro",
+        "pt": "Heliodoro",
+        "en": "Heliodor"
+      },
       "ESM": {
         "es": "Esmeralda",
         "pt": "Esmeralda",
         "en": "Emerald"
       },
-      "DIA": {
-        "es": "Diamante",
-        "pt": "Diamante",
-        "en": "Diamond"
+      "GRA": {
+        "es": "Granate",
+        "pt": "Granada",
+        "en": "Garnet",
+        "variedades": {
+          "S": {
+            "es": "Espesartita",
+            "pt": "Espessartita",
+            "en": "Spessartine"
+          },
+          "V": {
+            "es": "Granate verde",
+            "pt": "Granada verde",
+            "en": "Green garnet"
+          }
+        }
+      },
+      "PED": {
+        "es": "Peridoto",
+        "pt": "Peridoto",
+        "en": "Peridot"
+      },
+      "TIT": {
+        "es": "Titanita",
+        "pt": "Titanita",
+        "en": "Titanite"
+      },
+      "ZAF": {
+        "es": "Zafiro",
+        "pt": "Safira",
+        "en": "Sapphire",
+        "variedades": {
+          "Y": {
+            "es": "Zafiro amarillo",
+            "pt": "Safira amarela",
+            "en": "Yellow sapphire"
+          },
+          "A": {
+            "es": "Zafiro azul",
+            "pt": "Safira azul",
+            "en": "Blue sapphire"
+          },
+          "V": {
+            "es": "Zafiro verde",
+            "pt": "Safira verde",
+            "en": "Green sapphire"
+          },
+          "N": {
+            "es": "Zafiro negro",
+            "pt": "Safira preta",
+            "en": "Black sapphire"
+          }
+        }
       },
       "RUB": {
         "es": "Rubí",
         "pt": "Rubi",
         "en": "Ruby"
       },
-      "ZAF": {
-        "es": "Zafiro",
-        "pt": "Safira",
-        "en": "Sapphire"
+      "AND": {
+        "es": "Andalucita",
+        "pt": "Andaluzita",
+        "en": "Andalusite"
       },
-      "AME": {
-        "es": "Amatista",
-        "pt": "Ametista",
-        "en": "Amethyst"
+      "AGA": {
+        "es": "Ágata",
+        "pt": "Ágata",
+        "en": "Agate",
+        "variedades": {
+          "C": {
+            "es": "Ágata de colores",
+            "pt": "Ágata colorida",
+            "en": "Colored agate"
+          },
+          "F": {
+            "es": "Ágata de fuego",
+            "pt": "Ágata de fogo",
+            "en": "Fire agate"
+          }
+        }
       },
-      "CUA": {
-        "es": "Cuarzo",
-        "pt": "Quartzo",
-        "en": "Quartz"
+      "COR": {
+        "es": "Cornalina",
+        "pt": "Cornalina",
+        "en": "Carnelian"
       },
-      "CRO": {
-        "es": "Cuarzo rosa",
-        "pt": "Quartzo rosa",
-        "en": "Rose quartz"
+      "OPA": {
+        "es": "Ópalo",
+        "pt": "Opala",
+        "en": "Opal",
+        "variedades": {
+          "N": {
+            "es": "Ópalo noble",
+            "pt": "Opala nobre",
+            "en": "Precious opal"
+          },
+          "A": {
+            "es": "Ópalo australiano",
+            "pt": "Opala australiana",
+            "en": "Australian opal"
+          },
+          "T": {
+            "es": "Ópalo etíope transparente",
+            "pt": "Opala etíope transparente",
+            "en": "Clear Ethiopian opal"
+          },
+          "B": {
+            "es": "Ópalo etíope negro",
+            "pt": "Opala etíope preta",
+            "en": "Black Ethiopian opal"
+          },
+          "D": {
+            "es": "Ópalo andino",
+            "pt": "Opala andina",
+            "en": "Andean opal"
+          }
+        }
       },
-      "CIT": {
-        "es": "Citrino",
-        "pt": "Citrino",
-        "en": "Citrine"
+      "LAB": {
+        "es": "Labradorita",
+        "pt": "Labradorita",
+        "en": "Labradorite"
       },
-      "CAH": {
-        "es": "Cuarzo ahumado",
-        "pt": "Quartzo fumê",
-        "en": "Smoky quartz"
+      "PLU": {
+        "es": "Piedra luna",
+        "pt": "Pedra da lua",
+        "en": "Moonstone"
       },
-      "TOP": {
-        "es": "Topacio",
-        "pt": "Topázio",
-        "en": "Topaz"
+      "PSO": {
+        "es": "Piedra del sol",
+        "pt": "Pedra do sol",
+        "en": "Sunstone"
       },
       "TUR": {
         "es": "Turquesa",
         "pt": "Turquesa",
         "en": "Turquoise"
       },
-      "OPA": {
-        "es": "Ópalo",
-        "pt": "Opala",
-        "en": "Opal"
+      "CRI": {
+        "es": "Crisocola",
+        "pt": "Crisocola",
+        "en": "Chrysocolla"
       },
-      "AGA": {
-        "es": "Ágata",
-        "pt": "Ágata",
-        "en": "Agate"
+      "SER": {
+        "es": "Serpentina",
+        "pt": "Serpentina",
+        "en": "Serpentine"
       },
-      "ONI": {
-        "es": "Ónix",
-        "pt": "Ônix",
-        "en": "Onyx"
+      "PIR": {
+        "es": "Pirita",
+        "pt": "Pirita",
+        "en": "Pyrite"
       },
-      "JAS": {
-        "es": "Jaspe",
-        "pt": "Jaspe",
-        "en": "Jasper"
+      "AZU": {
+        "es": "Azurita",
+        "pt": "Azurita",
+        "en": "Azurite"
+      },
+      "LAV": {
+        "es": "Larvikita",
+        "pt": "Larvikita",
+        "en": "Larvikite"
+      },
+      "SOD": {
+        "es": "Sodalita",
+        "pt": "Sodalita",
+        "en": "Sodalite"
       },
       "LAP": {
         "es": "Lapislázuli",
@@ -146,70 +390,163 @@
         "pt": "Malaquita",
         "en": "Malachite"
       },
-      "GRA": {
-        "es": "Granate",
-        "pt": "Granada",
-        "en": "Garnet"
+      "ONI": {
+        "es": "Ónix",
+        "pt": "Ônix",
+        "en": "Onyx",
+        "variedades": {
+          "C": {
+            "es": "Ónix cielo",
+            "pt": "Ônix céu",
+            "en": "Sky onyx"
+          }
+        }
       },
-      "PER": {
-        "es": "Perla",
-        "pt": "Pérola",
-        "en": "Pearl"
+      "OBS": {
+        "es": "Obsidiana",
+        "pt": "Obsidiana",
+        "en": "Obsidian",
+        "variedades": {
+          "C": {
+            "es": "Obsidiana caoba",
+            "pt": "Obsidiana mogno",
+            "en": "Mahogany obsidian"
+          },
+          "S": {
+            "es": "Obsidiana sanguínea",
+            "pt": "Obsidiana sanguínea",
+            "en": "Blood obsidian"
+          },
+          "T": {
+            "es": "Obsidiana tigre",
+            "pt": "Obsidiana tigre",
+            "en": "Tiger obsidian"
+          },
+          "D": {
+            "es": "Obsidiana dorada",
+            "pt": "Obsidiana dourada",
+            "en": "Gold sheen obsidian"
+          },
+          "P": {
+            "es": "Obsidiana plateada",
+            "pt": "Obsidiana prateada",
+            "en": "Silver sheen obsidian"
+          },
+          "A": {
+            "es": "Obsidiana arcoíris",
+            "pt": "Obsidiana arco-íris",
+            "en": "Rainbow obsidian"
+          },
+          "H": {
+            "es": "Obsidiana manto huichol",
+            "pt": "Obsidiana manto huichol",
+            "en": "Huichol cloak obsidian"
+          }
+        }
       },
-      "PLU": {
-        "es": "Piedra luna",
-        "pt": "Pedra da lua",
-        "en": "Moonstone"
+      "ROD": {
+        "es": "Rodocrosita",
+        "pt": "Rodocrosita",
+        "en": "Rhodochrosite"
       },
-      "OJT": {
-        "es": "Ojo de tigre",
-        "pt": "Olho de tigre",
-        "en": "Tiger's eye"
-      },
-      "AGU": {
-        "es": "Aguamarina",
-        "pt": "Água-marinha",
-        "en": "Aquamarine"
-      },
-      "TUM": {
-        "es": "Turmalina",
-        "pt": "Turmalina",
-        "en": "Tourmaline"
-      },
-      "PED": {
-        "es": "Peridoto",
-        "pt": "Peridoto",
-        "en": "Peridot"
-      },
-      "COR": {
-        "es": "Cornalina",
-        "pt": "Cornalina",
-        "en": "Carnelian"
-      },
-      "LAB": {
-        "es": "Labradorita",
-        "pt": "Labradorita",
-        "en": "Labradorite"
+      "CRP": {
+        "es": "Crisoprasa",
+        "pt": "Crisoprásio",
+        "en": "Chrysoprase"
       },
       "AMZ": {
         "es": "Amazonita",
         "pt": "Amazonita",
         "en": "Amazonite"
       },
-      "SOD": {
-        "es": "Sodalita",
-        "pt": "Sodalita",
-        "en": "Sodalite"
+      "FLU": {
+        "es": "Fluorita",
+        "pt": "Fluorita",
+        "en": "Fluorite"
       },
-      "OBS": {
-        "es": "Obsidiana",
-        "pt": "Obsidiana",
-        "en": "Obsidian"
+      "LAR": {
+        "es": "Larimar",
+        "pt": "Larimar",
+        "en": "Larimar"
       },
-      "ROD": {
-        "es": "Rodocrosita",
-        "pt": "Rodocrosita",
-        "en": "Rhodochrosite"
+      "JAD": {
+        "es": "Jade",
+        "pt": "Jade",
+        "en": "Jade"
+      },
+      "OJT": {
+        "es": "Ojo de tigre",
+        "pt": "Olho de tigre",
+        "en": "Tiger's eye"
+      },
+      "SPO": {
+        "es": "Spondylus",
+        "pt": "Spondylus",
+        "en": "Spondylus",
+        "variedades": {
+          "O": {
+            "es": "Spondylus naranja",
+            "pt": "Spondylus laranja",
+            "en": "Orange spondylus"
+          },
+          "R": {
+            "es": "Spondylus rojo",
+            "pt": "Spondylus vermelho",
+            "en": "Red spondylus"
+          },
+          "M": {
+            "es": "Spondylus morado",
+            "pt": "Spondylus roxo",
+            "en": "Purple spondylus"
+          },
+          "N": {
+            "es": "Spondylus negro",
+            "pt": "Spondylus preto",
+            "en": "Black spondylus"
+          }
+        }
+      },
+      "MPE": {
+        "es": "Madreperla (nácar)",
+        "pt": "Madrepérola (nácar)",
+        "en": "Mother-of-pearl (nacre)"
+      },
+      "PER": {
+        "es": "Perla",
+        "pt": "Pérola",
+        "en": "Pearl"
+      },
+      "CHU": {
+        "es": "Chunguita",
+        "pt": "Chunguita",
+        "en": "Chunguita"
+      }
+    },
+    "tallas": {
+      "F": {
+        "es": "Facetada",
+        "pt": "Facetada",
+        "en": "Faceted"
+      },
+      "C": {
+        "es": "Cabujón",
+        "pt": "Cabochão",
+        "en": "Cabochon"
+      },
+      "B": {
+        "es": "Bruta",
+        "pt": "Bruta",
+        "en": "Rough"
+      },
+      "E": {
+        "es": "Cabujón estrella",
+        "pt": "Cabochão estrela",
+        "en": "Star cabochon"
+      },
+      "G": {
+        "es": "Cabujón ojo de gato",
+        "pt": "Cabochão olho de gato",
+        "en": "Cat's-eye cabochon"
       }
     }
   },
@@ -221,8 +558,8 @@
         "AG"
       ],
       "piedras": [
-        "ESM",
-        "AME"
+        "ESMF",
+        "CUAFA"
       ],
       "nombre": {
         "es": "Anillo de plata con esmeralda y amatista",
@@ -251,7 +588,7 @@
         "AU"
       ],
       "piedras": [
-        "RUB"
+        "RUBF"
       ],
       "nombre": {
         "es": "Anillo de oro con rubí",
@@ -281,7 +618,7 @@
         "CU"
       ],
       "piedras": [
-        "TUR"
+        "TURC"
       ],
       "nombre": {
         "es": "Collar de plata y cobre con turquesa",
@@ -337,7 +674,7 @@
         "AG"
       ],
       "piedras": [
-        "AGU"
+        "AGUF"
       ],
       "nombre": {
         "es": "Aretes de plata con aguamarina",
@@ -367,8 +704,8 @@
         "AG"
       ],
       "piedras": [
-        "ZAF",
-        "CIT"
+        "ZAFFA",
+        "CUAFI"
       ],
       "nombre": {
         "es": "Dije de oro y plata con zafiro y citrino",
@@ -397,7 +734,7 @@
         "CU"
       ],
       "piedras": [
-        "OJT"
+        "OJTC"
       ],
       "nombre": {
         "es": "Anillo de cobre con ojo de tigre",
@@ -426,8 +763,8 @@
         "AL"
       ],
       "piedras": [
-        "LAP",
-        "MAL"
+        "LAPC",
+        "MALC"
       ],
       "nombre": {
         "es": "Collar de alpaca con lapislázuli y malaquita",
@@ -457,9 +794,9 @@
         "AU"
       ],
       "piedras": [
-        "OPA",
+        "OPACN",
         "PER",
-        "COR"
+        "CORC"
       ],
       "nombre": {
         "es": "Pulsera de plata y oro con ópalo, perla y cornalina",
